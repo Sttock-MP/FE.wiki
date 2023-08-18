@@ -11,7 +11,7 @@
 ## 자료
 
 - [기술스택](기술스택)
-- [프로토타입](https://www.figma.com/file/3cki4gd03qRzzvzSL9O0PL/%EC%8A%A4%EB%98%91?type=design&node-id=159-28&t=3IhoyY8fHftkinHd-0)
+- [프로토타입 (클릭시 Figma로 이동) ](https://www.figma.com/file/3cki4gd03qRzzvzSL9O0PL/%EC%8A%A4%EB%98%91?type=design&node-id=159-28&t=3IhoyY8fHftkinHd-0)
 - [서비스구조](서비스구조)
 - [DB설계](DB설계)
 - [API](API)
